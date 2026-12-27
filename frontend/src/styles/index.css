@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-navy: #0b3566;
+  --color-navy-deep: #072547;
+  --color-teal: #0b7a75;
+  --color-teal-bright: #2cc4b8;
+  --color-ink: #13233a;
+  --color-muted: #4f5f75;
+  --color-mist: #f3f6f9;
+  --color-line: #dbe3ec;
+  --font-sans: 'Anek Latin Variable', 'Anek Devanagari Variable', system-ui, sans-serif;
+}
+
+body { @apply bg-white font-sans text-ink antialiased; font-size: 1.0625rem; }
+h1, h2, h3 { @apply text-navy; text-wrap: balance; }
+:focus-visible { outline: 3px solid var(--color-teal-bright); outline-offset: 2px; }
+section[id] { scroll-margin-top: 4.5rem; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+
+@utility shell { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+@utility btn { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-5 py-2.5 font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50; }
+@utility btn-primary { @apply bg-navy text-white hover:bg-navy-deep; }
+@utility btn-secondary { @apply border border-navy/30 bg-white text-navy hover:bg-mist; }
+@utility panel { @apply rounded-xl border border-line bg-white p-5 sm:p-6; }

@@ -1,0 +1,17 @@
+# secrets
+.env
+.env.*
+!.env.example
+serviceAccount*.json
+# node
+node_modules/
+dist/
+*.tsbuildinfo
+# python
+.venv/
+__pycache__/
+.pytest_cache/
+# firebase / editor
+.firebase/
+firebase-debug.log
+.DS_Store
